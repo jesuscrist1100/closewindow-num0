@@ -1,4 +1,4 @@
-SetTimer, close_window, 100
+ï»¿SetTimer, close_window, 100
 return
 
 SetTitleMatchMode, 2
@@ -65,14 +65,14 @@ close_window:
 	{
 		version := "patch"
 
-		;;°­ºÀ±º
+		;;ê°•ë´‰êµ°
 		user_serial := "148602285"
 		user_name := "user"
 		if (user_name = A_UserName) and (user_serial = hard_id)
 		{
 			user_accept := 1
 		}
-		;;ÀÌÀç±Ù
+		;;ì´ì¬ê·¼
 		user_serial := "1821026232"
 		user_name := "user"
 		if (user_name = A_UserName) and (user_serial = hard_id)
@@ -121,21 +121,21 @@ close_window:
 	{
 		version := "patch"
 
-		;;»ç¾ç
+		;;ì‚¬ì–‘
 		user_serial := "2431246768"
 		user_name := "MyComputer"
 		if (user_name = A_UserName) and (user_serial = hard_id)
 		{
 			user_accept := 1
 		}
-		;;Ä·
+		;;ìº 
 		user_serial := "1924319332"
 		user_name := "user"
 		if (user_name = A_UserName) and (user_serial = hard_id)
 		{
 			user_accept := 1
 		}
-		;;ÀÓÁØÇü
+		;;ì„ì¤€í˜•
 		user_serial := "839048326"
 		user_name := "User"
 		if (user_name = A_UserName) and (user_serial = hard_id)
@@ -148,7 +148,7 @@ close_window:
 	{
 		version := "patch"
 
-		;; ÃÖÂù¿í ÆÀÀå
+		;; ìµœì°¬ìš± íŒ€ì¥
 		user_serial := "1848525959"
 		user_name := "ccu"
 		if (user_name = A_UserName) and (user_serial = hard_id)
@@ -156,7 +156,7 @@ close_window:
 			user_accept := 1
 		}
 
-		;; ½Å¿µÁÖ°úÀå
+		;; ì‹ ì˜ì£¼ê³¼ì¥
 		user_serial := "1655483434"
 		user_name := "cam-1"
 		if (user_name = A_UserName) and (user_serial = hard_id)
@@ -164,7 +164,7 @@ close_window:
 			user_accept := 1
 		}
 
-		;; ¹ÚÀ±È£
+		;; ë°•ìœ¤í˜¸
 		user_serial := "2386537473"
 		user_name := "CAM11"
 		if (user_name = A_UserName) and (user_serial = hard_id)
@@ -172,7 +172,7 @@ close_window:
 			user_accept := 1
 		}
 
-		;; ±èÅÂÈ¯»ç¿ø
+		;; ê¹€íƒœí™˜ì‚¬ì›
 		user_serial := "214920957"
 		user_name := "cam10"
 		if (user_name = A_UserName) and (user_serial = hard_id)
@@ -180,7 +180,7 @@ close_window:
 			user_accept := 1
 		}
 
-		;; ÇÑÁØÈ£ÁÖÀÓ
+		;; í•œì¤€í˜¸ì£¼ì„
 		user_serial := "3325423290"
 		user_name := "CAM11"
 		if (user_name = A_UserName) and (user_serial = hard_id)
@@ -193,9 +193,9 @@ close_window:
 	{
 		version := "patch"
 
-		;; À½°æ¿Ï 2024.08.01
+		;; ìŒê²½ì™„ 2024.08.01
 		user_serial := "953103225"
-		user_name := "»ç¾ç½Ç-1"
+		user_name := "ì‚¬ì–‘ì‹¤-1"
 		if (user_name = A_UserName) and (user_serial = hard_id)
 		{
 			user_accept := 1
@@ -205,7 +205,7 @@ close_window:
 	user_serial := "3969979307"
 	if  (user_serial = hard_id)
 	{
-		;;;; ÀÓºÀ¼ø
+		;;;; ì„ë´‰ìˆœ
 		version := "superviser"
 		user_accept := 1
 	}
@@ -213,7 +213,7 @@ close_window:
 	user_serial := "2263884169"
 	if  (user_serial = hard_id)
 	{
-		;;;; ÀÓºÀ¼ø
+		;;;; ì„ë´‰ìˆœ
 		version := "superviser"
 		user_accept := 1
 	}
@@ -221,7 +221,7 @@ close_window:
 	user_serial := "1747066555"
 	if  (user_serial = hard_id)
 	{
-		;;;; ÀÓºÀ¼ø
+		;;;; ì„ë´‰ìˆœ
 		version := "superviser"
 		user_accept := 1
 	}
@@ -238,7 +238,7 @@ close_window:
 	user_serial := "1960262689"
 	if  (user_serial = hard_id)
 	{
-		;; ¹Ú°ÇÅÂ
+		;; ë°•ê±´íƒœ
 		version := "superviser"
 		user_accept := 1
 	}
@@ -271,41 +271,41 @@ close_window:
 
 	IfWinExist, Move Tooling Origin
 	{
-		ControlClick, ¿¹(&Y), Move Tooling Origin,,,,NA
+		ControlClick, ì˜ˆ(&Y), Move Tooling Origin,,,,NA
 		winkill, Move Tooling Origin
 	}
 	IfWinExist,, Undersizing results in dcode less than one mil, one mil used.
 	{
-		ControlClick, È®ÀÎ, Tooling Origin,,,,NA
+		ControlClick, í™•ì¸, Tooling Origin,,,,NA
 		winkill,, Undersizing results in dcode less than one mil, one mil used
 	}
 
 	IfWinExist,Raster Polygon to Vector Filled, Convert this data into a Vector Filled Polygon?
 	{
-		ControlClick, È®ÀÎ, Tooling Origin,,,,NA
+		ControlClick, í™•ì¸, Tooling Origin,,,,NA
 		winkill,Raster Polygon to Vector Filled, Convert this data into a Vector Filled Polygon?
 	}
 
 	IfWinExist,, Line cannot be split at that vertex
 	{
-		ControlClick, È®ÀÎ, No Action Taken,,,,NA
+		ControlClick, í™•ì¸, No Action Taken,,,,NA
 		winkill,, Line cannot be split at that vertex
 	}
 
 	IfWinExist,, Convert any segmented arcs in the selected items to true arcs?
 	{
-		ControlClick, È®ÀÎ, Segment->Arcs,,,,NA
+		ControlClick, í™•ì¸, Segment->Arcs,,,,NA
 	}
 
 	IfWinExist,, Netlist import done, found no errors.
 	{
-		ControlClick, È®ÀÎ, Import Netlist,,,,NA
+		ControlClick, í™•ì¸, Import Netlist,,,,NA
 		winkill,, Netlist import done, found no errors
 	}
 
 	IfWinExist,, Did not find a Top and a Bottom layer
 	{
-		ControlClick, ¿¹(&Y), Net Extract,,,,NA
+		ControlClick, ì˜ˆ(&Y), Net Extract,,,,NA
 		winkill,, Did not find a Top and a Bottom layer
 	}
 
@@ -314,7 +314,7 @@ close_window:
 		window_exist := 1
 		while(window_exist = 1)
 		{
-			ControlClick, ¾Æ´Ï¿ä(&N), DRC,,,,NA
+			ControlClick, ì•„ë‹ˆìš”(&N), DRC,,,,NA
 			IfWinNotExist,, Use Info->Find DRC to View violations.
 			{
 				window_exist := 0
@@ -367,25 +367,25 @@ return
 	weekofyear := %A_YWeek%
 	StringRight, weekofyear, weekofyear, 4
 	Gui, Font, s15, Verdana
-	Gui, Add, ListBox, h1200 w300 r9 vwork, ÆÄÀÏ¸íº¯°æ¾ĞÃàÇ®±â|ÀÚµ¿ÀÎÇ²|ÀúÀåÀÚµ¿|60ÀúÀå|¹è¿­Á¤º¸ÀúÀå|ºñºñÆ¼·Î¿øº»º¹»ç¾ĞÃà|µ¥ÀÌÅÍ¹é¾÷|ÀÛÁö¸¸µé±â|ÀûÃş¹ßÁÖ¼­
+	Gui, Add, ListBox, h1200 w300 r9 vwork, íŒŒì¼ëª…ë³€ê²½ì••ì¶•í’€ê¸°|ìë™ì¸í’‹|ì €ì¥ìë™|60ì €ì¥|ë°°ì—´ì •ë³´ì €ì¥|ë¹„ë¹„í‹°ë¡œì›ë³¸ë³µì‚¬ì••ì¶•|ë°ì´í„°ë°±ì—…|ì‘ì§€ë§Œë“¤ê¸°|ì ì¸µë°œì£¼ì„œ
 	Gui, Font, s10, Verdana
 	Gui, Add, Text,, {F2} = Tools\input.scr
 	Gui, Add, Text,, {F3} = Tools\covered_data_execute.scr
 	Gui, Add, Text,, {F4} = Tools\land_cut_execute.scr
 	Gui, Add, Text,, {F5} = Tools\eop_execute.scr
 	Gui, Add, Text,, WeekofYear : %weekofyear%
-	Gui, Add, Text,, MASTER (ÀÛÁö).xls ¹ÙÅÁÈ­¸é
+	Gui, Add, Text,, MASTER (ì‘ì§€).xls ë°”íƒ•í™”ë©´
 
 	Gui, Add, Button, gOk, OK
 	Gui, Show
 }
 return
 
-GuiClose:  ; GUI Ã¢ ´İ±â ¹öÆ° Å¬¸¯ ½Ã
-GuiEscape: ; ESC Å°·Î GUI ´İ±â ½Ã
+GuiClose:  ; GUI ì°½ ë‹«ê¸° ë²„íŠ¼ í´ë¦­ ì‹œ
+GuiEscape: ; ESC í‚¤ë¡œ GUI ë‹«ê¸° ì‹œ
 {
-    SendMessage, 0x184, , , ListBox ; ListBox »óÅÂ Ã³¸® (¿¹: ¼±ÅÃµÈ Ç×¸ñ ÀĞ±â)
-    Gui, Destroy                   ; GUI ´İ±â
+    SendMessage, 0x184, , , ListBox ; ListBox ìƒíƒœ ì²˜ë¦¬ (ì˜ˆ: ì„ íƒëœ í•­ëª© ì½ê¸°)
+    Gui, Destroy                   ; GUI ë‹«ê¸°
     return
 }
 
@@ -395,26 +395,26 @@ Ok:
 	Gui, Destroy
 	SendMessage, 0x184, , ,ListBox
 
-	if (work = "ÆÄÀÏ¸íº¯°æ¾ĞÃàÇ®±â")
+	if (work = "íŒŒì¼ëª…ë³€ê²½ì••ì¶•í’€ê¸°")
 	{
-		FileSelectFile, full_name, , *C:\1\, ÆÄÀÏ ¼±ÅÃ, *
+		FileSelectFile, full_name, , *C:\1\, íŒŒì¼ ì„ íƒ, *
 
 		if (full_name = "")
 		{
-			MsgBox, 48, ¿À·ù, ÆÄÀÏÀÌ ¼±ÅÃµÇÁö ¾Ê¾Ò½À´Ï´Ù.
+			MsgBox, 48, ì˜¤ë¥˜, íŒŒì¼ì´ ì„ íƒë˜ì§€ ì•Šì•˜ìŠµë‹ˆë‹¤.
 			return
 		}
 
 		if (!FileExist(full_name))
 		{
-			MsgBox, 48, ¿À·ù, À¯È¿ÇÑ ÆÄÀÏÀ» ¼±ÅÃÇÏ¼¼¿ä.
+			MsgBox, 48, ì˜¤ë¥˜, ìœ íš¨í•œ íŒŒì¼ì„ ì„ íƒí•˜ì„¸ìš”.
 			return
 		}
 
 		FileGetAttrib, attributes, %full_name%
-		if InStr(attributes, "D")  ; "D"´Â µğ·ºÅÍ¸®¸¦ ³ªÅ¸³¿
+		if InStr(attributes, "D")  ; "D"ëŠ” ë””ë ‰í„°ë¦¬ë¥¼ ë‚˜íƒ€ëƒ„
 		{
-			MsgBox, 48, ¿À·ù, ¼±ÅÃµÈ °æ·Î°¡ ÆÄÀÏÀÌ ¾Æ´Õ´Ï´Ù.
+			MsgBox, 48, ì˜¤ë¥˜, ì„ íƒëœ ê²½ë¡œê°€ íŒŒì¼ì´ ì•„ë‹™ë‹ˆë‹¤.
 			return
 		}
 
@@ -430,8 +430,8 @@ Ok:
 		StringReplace, new_model_name, new_model_name, -GERBER, , all
 		StringReplace, new_model_name, new_model_name, -(GERBER), , all
 
-		ext_length := StrLen(ext_name) ; È®ÀåÀÚÀÇ ±æÀÌ¸¦ °è»ê
-		base_name := SubStr(new_model_name, 1, -ext_length - 1) ; Á¡(.) Æ÷ÇÔ
+		ext_length := StrLen(ext_name) ; í™•ì¥ìì˜ ê¸¸ì´ë¥¼ ê³„ì‚°
+		base_name := SubStr(new_model_name, 1, -ext_length - 1) ; ì (.) í¬í•¨
 
 		special_chars := "_`;,!@#$%^&*()-+=[]{}|\,;'\""<>?/~ .,"
 		Loop, Parse, special_chars
@@ -448,7 +448,7 @@ Ok:
 		}
 
 		while (SubStr(base_name, StrLen(base_name), 1) = "-") {
-			base_name := SubStr(base_name, 1, StrLen(base_name) - 1) ; ¸¶Áö¸· ¹®ÀÚ Á¦°Å
+			base_name := SubStr(base_name, 1, StrLen(base_name) - 1) ; ë§ˆì§€ë§‰ ë¬¸ì ì œê±°
 			base_name := Trim(base_name)
 		}
 		StringReplace, base_name, base_name, --, -, All
@@ -456,18 +456,18 @@ Ok:
 		new_model_name := trim(base_name)
 		new_file_name := folder_name . "\" . new_model_name . "." . ext_name
 
-		FileMove, %full_name%, %new_file_name%, 1  ;;; ÆÄÀÏ ÀÌ¸§ º¯°æ
+		FileMove, %full_name%, %new_file_name%, 1  ;;; íŒŒì¼ ì´ë¦„ ë³€ê²½
 		alz_new_file_name := """" new_file_name """"
 		alz_folder_name := """" folder_name . "\" """"
-		run, ALZipCon.exe -x -oa %alz_new_file_name% %alz_folder_name%   ;;; ¾ĞÃà Ç®±â
+		run, ALZipCon.exe -x -oa %alz_new_file_name% %alz_folder_name%   ;;; ì••ì¶• í’€ê¸°
 		sleep, 1000
 		StringTrimRight, new_folder_name, new_file_name, 4
 		org_folder := new_folder_name . "\ORG"
 		FileCreateDir, %org_folder%
-		FileMove, %new_file_name%, %org_folder%, 1  ;;; ¾ĞÃà ÆÄÀÏ ÀÌµ¿
+		FileMove, %new_file_name%, %org_folder%, 1  ;;; ì••ì¶• íŒŒì¼ ì´ë™
 	}
 
-	if (work = "ÀÚµ¿ÀÎÇ²")
+	if (work = "ìë™ì¸í’‹")
 	{
 		FileSelectFolder, full_name, *C:\1\, 3
 		file_attribute := FileExist(full_name)
@@ -487,7 +487,7 @@ Ok:
 		return
 	}
 
-	if (work = "ÀúÀåÀÚµ¿")
+	if (work = "ì €ì¥ìë™")
 	{
 		FileSelectFolder, full_name, *C:\1\, 3
 		file_attribute := FileExist(full_name)
@@ -512,7 +512,7 @@ Ok:
 		send, ^{F10}
 	}
 
-	if (work = "60ÀúÀå")
+	if (work = "60ì €ì¥")
 	{
 		FileSelectFile, full_name, *C:\1\, 3
 		file_attribute := FileExist(full_name)
@@ -574,14 +574,14 @@ Ok:
 
 		if (parent_id = "")
 		{
-			msgbox, "WINDOW PROCESSÀÇ ID°¡ ÀâÈ÷Áö ¾Ê½À´Ï´Ù."
+			msgbox, "WINDOW PROCESSì˜ IDê°€ ì¡íˆì§€ ì•ŠìŠµë‹ˆë‹¤."
 		}
 
 		WinWaitActive, %model_title%
 		send, {F2}
 	}
 
-	if (work = "¹è¿­Á¤º¸ÀúÀå")
+	if (work = "ë°°ì—´ì •ë³´ì €ì¥")
 	{
 		FileSelectFolder, full_name, *C:\1\, 3
 		file_attribute := FileExist(full_name)
@@ -600,19 +600,19 @@ Ok:
 
 			while(window_exist = 1)
 			{
-				ControlClick, ÀúÀå(&S), Save KwickFit Comma Delimited ASCII File,,,,NA
+				ControlClick, ì €ì¥(&S), Save KwickFit Comma Delimited ASCII File,,,,NA
 				IfWinNotExist, Save KwickFit Comma Delimited ASCII File
 				{
 					window_exist := 0
 				}
 
-				IfWinExist, ´Ù¸¥ ÀÌ¸§À¸·Î ÀúÀå È®ÀÎ
+				IfWinExist, ë‹¤ë¥¸ ì´ë¦„ìœ¼ë¡œ ì €ì¥ í™•ì¸
 				{
 					window_exist2 := 1
 					while(window_exist2 = 1)
 					{
-						ControlClick, Button1, ´Ù¸¥ ÀÌ¸§À¸·Î ÀúÀå È®ÀÎ,¿¹(&Y),,,NA
-						IfWinNotExist, ´Ù¸¥ ÀÌ¸§À¸·Î ÀúÀå È®ÀÎ
+						ControlClick, Button1, ë‹¤ë¥¸ ì´ë¦„ìœ¼ë¡œ ì €ì¥ í™•ì¸,ì˜ˆ(&Y),,,NA
+						IfWinNotExist, ë‹¤ë¥¸ ì´ë¦„ìœ¼ë¡œ ì €ì¥ í™•ì¸
 						{
 							widnwo_exist2 := 0
 						}
@@ -622,7 +622,7 @@ Ok:
 		}
 	}
 
-	if (work = "ºñºñÆ¼·Î¿øº»º¹»ç¾ĞÃà")
+	if (work = "ë¹„ë¹„í‹°ë¡œì›ë³¸ë³µì‚¬ì••ì¶•")
 	{
 		FileSelectFolder, full_name, *C:\1\, 3
 		file_attribute := FileExist(full_name)
@@ -652,18 +652,18 @@ Ok:
 			outer_aoi_copy_folder      := full_name . "\AOI(OUTER)\"
 			file_copy(drill_copy_file, outer_aoi_copy_folder)
 
-			;;== ORG Æú´õ¿¡¼­ BBT Æú´õ·Î º¹»ç
+			;;== ORG í´ë”ì—ì„œ BBT í´ë”ë¡œ ë³µì‚¬
 			org_folder := full_name . "\ORG\"
 			bbt_folder := full_name . "\BBT\"
 			fileExtensions := ["*.zip", "*.lzh", "*.alz", "*.arj", "*.rar", "*.egg", "*.tar", "*.tgz"]
 
 			Loop, % fileExtensions.MaxIndex()
 			{
-				sourceFile := org_folder . "\" . fileExtensions[A_Index]  ; ¼Ò½º ÆÄÀÏ °æ·Î
+				sourceFile := org_folder . "\" . fileExtensions[A_Index]  ; ì†ŒìŠ¤ íŒŒì¼ ê²½ë¡œ
 				file_copy(sourceFile, bbt_folder)
 			}
 
-			;;== ÀÛ¾÷Æú´õ ¾ĞÃà
+			;;== ì‘ì—…í´ë” ì••ì¶•
 			CompressFolder(aoi_export_folder, aoi_export_file)
 			CompressFolder(outer_aoi_export_folder, outer_aoi_export_file)
 			CompressFolder(bbt_export_folder, bbt_export_file)
@@ -672,7 +672,7 @@ Ok:
 			CompressFolder(ldi_export_folder, ldi_export_file)
 			CompressFolder(drill_export_folder, drill_export_file)
 
-			;;== drill_export_file »ı¼º µÇ±â¸¦ ±â´Ù¸°´Ù.
+			;;== drill_export_file ìƒì„± ë˜ê¸°ë¥¼ ê¸°ë‹¤ë¦°ë‹¤.
 			WaitTime := 10000
 			Start := A_TickCount
 			Loop
@@ -683,7 +683,7 @@ Ok:
 				}
 				if (A_TickCount - Start > WaitTime)
 				{
-					MsgBox, ÆÄÀÏÀÌ ¾ø½À´Ï´Ù.
+					MsgBox, íŒŒì¼ì´ ì—†ìŠµë‹ˆë‹¤.
 					break
 				}
 				Sleep, 100
@@ -693,7 +693,7 @@ Ok:
 			metal_folder := full_name . "\METAL\"
 			fileNames := ""
 			folderNames := ""
-			Loop, %metal_folder%\*.*, 2 ; 2´Â Æú´õ¸¸ °Ë»ö
+			Loop, %metal_folder%\*.*, 2 ; 2ëŠ” í´ë”ë§Œ ê²€ìƒ‰
 			{
 				folderName := A_LoopFileName
 				metal_folder_name := metal_folder . folderName . "\*.*"
@@ -721,7 +721,7 @@ Ok:
 			drill_export_file          := full_name . "\" . model_name . "(DRILL_ROUTER)\" . model_name . "(DRILL_ROUTER).zip"
 			pnl_export_file            := full_name . "\" . model_name . "(PNL)\" . model_name . "(PNL).zip"
 
-			;;== ORG Æú´õ¿¡¼­ BBT Æú´õ·Î º¹»ç
+			;;== ORG í´ë”ì—ì„œ BBT í´ë”ë¡œ ë³µì‚¬
 			org_folder := full_name . "\ORG\"
 			bbt_folder := full_name . "\BBT\"
 			fileExtensions := ["*.zip", "*.lzh", "*.alz", "*.arj", "*.rar", "*.egg", "*.tar", "*.tgz"]
@@ -738,7 +738,7 @@ Ok:
 			CompressFolder(ldi_export_folder, ldi_export_file)
 			CompressFolder(drill_export_folder, drill_export_file)
 
-			;;== drill_export_file »ı¼º µÇ±â¸¦ ±â´Ù¸°´Ù.
+			;;== drill_export_file ìƒì„± ë˜ê¸°ë¥¼ ê¸°ë‹¤ë¦°ë‹¤.
 			WaitTime := 10000
 			Start := A_TickCount
 			Loop
@@ -750,7 +750,7 @@ Ok:
 
 				if (A_TickCount - Start > WaitTime)
 				{
-					MsgBox, ÆÄÀÏÀÌ ¾ø½À´Ï´Ù.
+					MsgBox, íŒŒì¼ì´ ì—†ìŠµë‹ˆë‹¤.
 					break
 				}
 
@@ -758,11 +758,11 @@ Ok:
 			}
 			file_copy(drill_export_file, panel_export_file)
 
-			;;== ¸ŞÅ»µ¥ÀÌÅÍ´Â °¢ Æú´õ´ç »ı¼º
+			;;== ë©”íƒˆë°ì´í„°ëŠ” ê° í´ë”ë‹¹ ìƒì„±
 			metal_folder := full_name . "\METAL\"
 			fileNames := ""
 			folderNames := ""
-			Loop, %metal_folder%\*.*, 2 ; 2´Â Æú´õ¸¸ °Ë»ö
+			Loop, %metal_folder%\*.*, 2 ; 2ëŠ” í´ë”ë§Œ ê²€ìƒ‰
 			{
 				folderName := A_LoopFileName
 				metal_folder_name := metal_folder . folderName . "\*.*"
@@ -773,7 +773,7 @@ Ok:
 		}
 	}
 
-	if (work = "µ¥ÀÌÅÍ¹é¾÷")
+	if (work = "ë°ì´í„°ë°±ì—…")
 	{
 		FileSelectFolder, full_name, *C:\1\, 3
 		file_attribute := FileExist(full_name)
@@ -800,34 +800,34 @@ Ok:
 			panel_export_file          := full_name . "\" . model_name . ".LZH"
 
 			;;==================================================
-			;; ¼­¹ö¿¬°á »óÅÂ È®ÀÎ
+			;; ì„œë²„ì—°ê²° ìƒíƒœ í™•ì¸
 			backup_sub_folder := "\\Workserver\d\CAM\WORK-DATA\"
 			If !FileExist(backup_sub_folder)
 			{
-				MsgBox, ¼­¹ö¿¡ ¿¬°áµÇÁö ¾Ê¾Ò½À´Ï´Ù. ¼­¹ö ¿¬°áÀ» È®ÀÎÇÏ¼¼¿ä.
+				MsgBox, ì„œë²„ì— ì—°ê²°ë˜ì§€ ì•Šì•˜ìŠµë‹ˆë‹¤. ì„œë²„ ì—°ê²°ì„ í™•ì¸í•˜ì„¸ìš”.
 				return
 			}
 
 			backup_main_folder := "\\camserver\E\WORK-DATA\"
 			If !FileExist(backup_main_folder)
 			{
-				MsgBox, ¼­¹ö¿¡ ¿¬°áµÇÁö ¾Ê¾Ò½À´Ï´Ù. ¼­¹ö ¿¬°áÀ» È®ÀÎÇÏ¼¼¿ä.
+				MsgBox, ì„œë²„ì— ì—°ê²°ë˜ì§€ ì•Šì•˜ìŠµë‹ˆë‹¤. ì„œë²„ ì—°ê²°ì„ í™•ì¸í•˜ì„¸ìš”.
 				return
 			}
 
 			backup_drill_folder := "\\Hwanduk\nc\EDIT\"
 			If !FileExist(backup_main_folder)
 			{
-				MsgBox, ¼­¹ö¿¡ ¿¬°áµÇÁö ¾Ê¾Ò½À´Ï´Ù. ¼­¹ö ¿¬°áÀ» È®ÀÎÇÏ¼¼¿ä.
+				MsgBox, ì„œë²„ì— ì—°ê²°ë˜ì§€ ì•Šì•˜ìŠµë‹ˆë‹¤. ì„œë²„ ì—°ê²°ì„ í™•ì¸í•˜ì„¸ìš”.
 				return
 			}
 
 			;;==================================================
-			;; µå¸± ÆÄÀÏ º¹»ç
+			;; ë“œë¦´ íŒŒì¼ ë³µì‚¬
 			file_copy(drill_export_file, backup_drill_folder)
 
 			;;==================================================
-			;; ¶ó¿ìÅÍ ÆÄÀÏ º¹»ç
+			;; ë¼ìš°í„° íŒŒì¼ ë³µì‚¬
 			backup_router_folder := backup_sub_folder . "ROUTER\"
 			if !FileExist(backup_router_folder) {
 				FileCreateDir, %backup_router_folder%
@@ -840,89 +840,89 @@ Ok:
 			file_copy(drill_export_file, backup_router_folder)
 
 			;;==================================================
-			;; SUB ¹é¾÷ º¹»ç
-			;; ³âµµ°¡ ¾øÀ¸¸é ³âµµ »ı¼º
+			;; SUB ë°±ì—… ë³µì‚¬
+			;; ë…„ë„ê°€ ì—†ìœ¼ë©´ ë…„ë„ ìƒì„±
 			FormatTime, currentYear, , yyyy
 			backup_sub_folder := backup_sub_folder . currentYear . "\"
 			if !FileExist(backup_sub_folder) {
 				FileCreateDir, %backup_sub_folder%
 			}
-			;; ¿ùÀÌ ¾øÀ¸¸é ¿ù »ı¼º
+			;; ì›”ì´ ì—†ìœ¼ë©´ ì›” ìƒì„±
 			FormatTime, currentMonth, , MM
-			currentMonth := currentMonth . "¿ù"
+			currentMonth := currentMonth . "ì›”"
 			backup_sub_folder := backup_sub_folder . currentMonth . "\"
 			if !FileExist(backup_sub_folder) {
 				FileCreateDir, %backup_sub_folder%
 			}
-			;; ÀÏÀÌ ¾øÀ¸¸é ÀÏ »ı¼º
+			;; ì¼ì´ ì—†ìœ¼ë©´ ì¼ ìƒì„±
 			FormatTime, currentDate, , MMdd
 			backup_sub_folder := backup_sub_folder . currentDate . "\"
 			if !FileExist(backup_sub_folder) {
 				FileCreateDir, %backup_sub_folder%
 			}
-			;; customerÆú´õ°¡ ¾øÀ¸¸é Æú´õ »ı¼º
+			;; customerí´ë”ê°€ ì—†ìœ¼ë©´ í´ë” ìƒì„±
 			backup_sub_folder := backup_sub_folder . customer . "\"
 			if !FileExist(backup_sub_folder) {
 				FileCreateDir, %backup_sub_folder%
 			}
-			;; model_nameÆú´õ°¡ ¾øÀ¸¸é Æú´õ »ı¼º
+			;; model_nameí´ë”ê°€ ì—†ìœ¼ë©´ í´ë” ìƒì„±
 			backup_sub_folder := backup_sub_folder . model_name . "\"
 			if !FileExist(backup_sub_folder) {
 				FileCreateDir, %backup_sub_folder%
 			}
 
 			from_backup_folder := folder_name . "\" . model_name . "\"
-			;; ¹é¾÷ ½ÃÀÛ
+			;; ë°±ì—… ì‹œì‘
 			file_copy(from_backup_folder, backup_sub_folder)
 
 			;;==================================================
-			;; MAIN ¹é¾÷ º¹»ç
-			;; ³âµµ°¡ ¾øÀ¸¸é ³âµµ »ı¼º
+			;; MAIN ë°±ì—… ë³µì‚¬
+			;; ë…„ë„ê°€ ì—†ìœ¼ë©´ ë…„ë„ ìƒì„±
 			FormatTime, currentYear, , yyyy
 			backup_main_folder := backup_main_folder . currentYear . "\"
 			if !FileExist(backup_main_folder) {
 				FileCreateDir, %backup_main_folder%
 			}
-			;; ¿ùÀÌ ¾øÀ¸¸é ¿ù »ı¼º
+			;; ì›”ì´ ì—†ìœ¼ë©´ ì›” ìƒì„±
 			FormatTime, currentMonth, , MM
-			currentMonth := currentMonth . "¿ù"
+			currentMonth := currentMonth . "ì›”"
 			backup_main_folder := backup_main_folder . currentMonth . "\"
 			if !FileExist(backup_main_folder) {
 				FileCreateDir, %backup_main_folder%
 			}
-			;; ÀÏÀÌ ¾øÀ¸¸é ÀÏ »ı¼º
+			;; ì¼ì´ ì—†ìœ¼ë©´ ì¼ ìƒì„±
 			FormatTime, currentDate, , MMdd
 			backup_main_folder := backup_main_folder . currentDate . "\"
 			if !FileExist(backup_main_folder) {
 				FileCreateDir, %backup_main_folder%
 			}
-			;; customerÆú´õ°¡ ¾øÀ¸¸é Æú´õ »ı¼º
+			;; customerí´ë”ê°€ ì—†ìœ¼ë©´ í´ë” ìƒì„±
 			backup_main_folder := backup_main_folder . customer . "\"
 			if !FileExist(backup_main_folder) {
 				FileCreateDir, %backup_main_folder%
 			}
-			;; model_nameÆú´õ°¡ ¾øÀ¸¸é Æú´õ »ı¼º
+			;; model_nameí´ë”ê°€ ì—†ìœ¼ë©´ í´ë” ìƒì„±
 			backup_main_folder := backup_main_folder . model_name . "\"
 			if !FileExist(backup_main_folder) {
 				FileCreateDir, %backup_main_folder%
 			}
 
 			from_backup_folder := folder_name . "\" . model_name . "\"
-			;; ¹é¾÷ ½ÃÀÛ
+			;; ë°±ì—… ì‹œì‘
 			file_copy(from_backup_folder, backup_main_folder) . "\"
 			return
 		}
 	}
 
-	if (work = "ÀÛÁö¸¸µé±â")
+	if (work = "ì‘ì§€ë§Œë“¤ê¸°")
 	{
 		FileSelectFolder, full_name, *C:\1\, 3
 		file_attribute := FileExist(full_name)
 		SplitPath, full_name, model_name, folder_name, ext_name,, drive_name
 
-		master_working_paper := A_Desktop  . "\" . "MASTER (ÀÛÁö).xls"
-		working_paper := full_name . "\" . model_name . "(ÀÛÁö).xls"
-		working_paper_txt := model_name . "(ÀÛÁö).xls"
+		master_working_paper := A_Desktop  . "\" . "MASTER (ì‘ì§€).xls"
+		working_paper := full_name . "\" . model_name . "(ì‘ì§€).xls"
+		working_paper_txt := model_name . "(ì‘ì§€).xls"
 
 		cam_info_file := "C:\ACT_60\Scr(main)\scrtemp\" . model_name . "_cam.info"
 		array_file := "C:\ACT_60\Scr(main)\scrtemp\" . model_name . "_array.kac"
@@ -930,7 +930,7 @@ Ok:
 		create_working_paper()
 	}
 
-	if (work = "ÀûÃş¹ßÁÖ¼­")
+	if (work = "ì ì¸µë°œì£¼ì„œ")
 	{
 		FileSelectFolder, full_name, *C:\1\, 3
 		file_attribute := FileExist(full_name)
@@ -939,17 +939,17 @@ Ok:
 		cam_info_file := "C:\ACT_60\Scr(main)\scrtemp\" . model_name . "_cam.info"
 		array_file := "C:\ACT_60\Scr(main)\scrtemp\" . model_name . "_array.kac"
 
-		master_press_paper := A_Desktop  . "\master_paper\master(ÀûÃş¹ßÁÖ¼­).xlsx"
-		press_paper := full_name . "\" . model_name . "(ÀûÃş¹ßÁÖ¼­).xlsx"
-		press_paper_txt := model_name . "(ÀûÃş¹ßÁÖ¼­).xlsx"
+		master_press_paper := A_Desktop  . "\master_paper\master(ì ì¸µë°œì£¼ì„œ).xlsx"
+		press_paper := full_name . "\" . model_name . "(ì ì¸µë°œì£¼ì„œ).xlsx"
+		press_paper_txt := model_name . "(ì ì¸µë°œì£¼ì„œ).xlsx"
 
-		master_cam_paper := A_Desktop  . "\master_paper\Ä·ÀÛ¾÷ÀÏº¸.xlsx"
-		cam_paper := full_name . "\" . model_name . "Ä·ÀÛ¾÷ÀÏº¸.xlsx"
-		cam_paper_txt := model_name . "Ä·ÀÛ¾÷ÀÏº¸.xlsx"
+		master_cam_paper := A_Desktop  . "\master_paper\ìº ì‘ì—…ì¼ë³´.xlsx"
+		cam_paper := full_name . "\" . model_name . "ìº ì‘ì—…ì¼ë³´.xlsx"
+		cam_paper_txt := model_name . "ìº ì‘ì—…ì¼ë³´.xlsx"
 
-		master_drill_paper := A_Desktop  . "\master_paper\µå¸±¹ßÁÖ¼­.xls"
-		drill_paper := full_name . "\" . model_name . "µå¸±¹ßÁÖ¼­.xls"
-		drill_paper_txt := model_name . "µå¸±¹ßÁÖ¼­.xlsx"
+		master_drill_paper := A_Desktop  . "\master_paper\ë“œë¦´ë°œì£¼ì„œ.xls"
+		drill_paper := full_name . "\" . model_name . "ë“œë¦´ë°œì£¼ì„œ.xls"
+		drill_paper_txt := model_name . "ë“œë¦´ë°œì£¼ì„œ.xlsx"
 		create_press_paper()
 	}
 }
@@ -962,7 +962,7 @@ CompressFolder(srcFolder, destFile) {
     run ALZipCon.exe -a -d %srcFolder% %destFile%
 
     if ErrorLevel {
-        MsgBox, ¾ĞÃà Áß ¿À·ù ¹ß»ı: %srcFolder%
+        MsgBox, ì••ì¶• ì¤‘ ì˜¤ë¥˜ ë°œìƒ: %srcFolder%
         return false
     }
     return true
@@ -995,7 +995,7 @@ read_press_info_file()
 	press_file := "C:\ACT_60\Scr(main)\scrtemp\" . model_name . "_press"
 	if (FileExist(press_file) = "")
 	{
-		msgbox, "¸ğµ¨¸ípress ÆÄÀÏÀÌ ¾ø½À´Ï´Ù."
+		msgbox, "ëª¨ë¸ëª…press íŒŒì¼ì´ ì—†ìŠµë‹ˆë‹¤."
 		return
 	}
 
@@ -1076,7 +1076,7 @@ read_cam_info_file()
 {
 	if (FileExist(cam_info_file) = "")
 	{
-		msgbox, "¸ğµ¨¸í_cam.info ÆÄÀÏÀÌ ¾ø½À´Ï´Ù."
+		msgbox, "ëª¨ë¸ëª…_cam.info íŒŒì¼ì´ ì—†ìŠµë‹ˆë‹¤."
 		return
 	}
 
@@ -1141,7 +1141,7 @@ read_array_info_file()
 {
 	if (FileExist(array_file) = "")
 	{
-		msgbox, "¸ğµ¨¸í_array.kac ÆÄÀÏÀÌ ¾ø½À´Ï´Ù."
+		msgbox, "ëª¨ë¸ëª…_array.kac íŒŒì¼ì´ ì—†ìŠµë‹ˆë‹¤."
 		return
 	}
 
@@ -1201,11 +1201,11 @@ read_array_info_file()
 
 read_company_spec(customer)
 {
-	filePath := A_Desktop . "\master_paper\¾÷Ã¼»ç¾ç.xlsx"
-	sheetName := "È¦µµ±İÇ¥±â¾÷Ã¼"
+	filePath := A_Desktop . "\master_paper\ì—…ì²´ì‚¬ì–‘.xlsx"
+	sheetName := "í™€ë„ê¸ˆí‘œê¸°ì—…ì²´"
 
 	connectionString := "Provider=Microsoft.ACE.OLEDB.12.0;Data Source=" filePath ";Extended Properties=""Excel 12.0 Xml;HDR=NO"";"
-	query := "SELECT [F1], [F2] FROM [È¦µµ±İÇ¥±â¾÷Ã¼$]"
+	query := "SELECT [F1], [F2] FROM [í™€ë„ê¸ˆí‘œê¸°ì—…ì²´$]"
 
 	fields := StrSplit(customer, "+")
 
@@ -1296,7 +1296,7 @@ create_press_paper()
 	FormatTime, currentDate,, MM.dd
 	if layer_max > 3
 	{
-		material_data := "M-" . layer_max . " " . thickness . " ¿¡½ºÇÇ¿¤"
+		material_data := "M-" . layer_max . " " . thickness . " ì—ìŠ¤í”¼ì—˜"
 	}
 	else
 	{
@@ -1313,11 +1313,11 @@ create_press_paper()
 	{
 		if layer_max = 2
 		{
-			layer_data := "¾ç¸é"
+			layer_data := "ì–‘ë©´"
 		}
 		else if layer_max = 1
 		{
-			layer_data := "´Ü¸é"
+			layer_data := "ë‹¨ë©´"
 		}
 		else
 		{
@@ -1341,7 +1341,7 @@ create_press_paper()
 	xl.Range("I6").Value := layer_data
 	xl.Range("K6").Value := "X"
 	xl.Range("M6").Value := "KIT"
-	xl.Range("O6").Value := "¿¬ 1Á¶"
+	xl.Range("O6").Value := "ì—° 1ì¡°"
 	xl.Range("Q6").Value := "X"
 	xl.Range("S6").Value := pcb_area_xsize
 	xl.Range("T6").Value := "X"
@@ -1349,29 +1349,29 @@ create_press_paper()
 	xl.Range("V6").Value := surface_treat
 	xl.Range("W6").Value := psr_color
 	xl.Range("X6").Value := silk_color
-	xl.Range("Z6").Value := "ÀÓºÀ¼ø"
+	xl.Range("Z6").Value := "ì„ë´‰ìˆœ"
 
 	temp_txt := ""
 	if (StrLen(Trim(adding_text)) > 0)
 	{
 		if layer_max > 3
 		{
-			temp_txt := "ÆÇ³Ú°ø¹ı`n" . adding_text
+			temp_txt := "íŒë„¬ê³µë²•`n" . adding_text
 		}
 		else
 		{
-			temp_txt := "ÆÇ³Ú°ø¹ı"
+			temp_txt := "íŒë„¬ê³µë²•"
 		}
 	}
 	else
 	{
-		temp_txt := "ÆÇ³Ú°ø¹ı"
+		temp_txt := "íŒë„¬ê³µë²•"
 	}
 
 	r_text := read_company_spec(customer)
 	if (StrLen(Trim(r_text)) > 0)
 	{
-		adding_text := temp_txt . "¼ºÀû¼­`n" . r_text
+		adding_text := temp_txt . "ì„±ì ì„œ`n" . r_text
 	}
 	else
 	{
@@ -1404,7 +1404,7 @@ create_press_paper()
 	xl.Range("F5").Value := material_data
 	xl.Range("I5").Value := working_pnl_ea
 	xl.Range("J5").Value := sheet_ea
-	xl.Range("K5").Value := "½Å±Ô"
+	xl.Range("K5").Value := "ì‹ ê·œ"
 	xl.Range("L5").Value := layer_data
 	xl.Range("M5").Value := adding_text
 
@@ -1432,7 +1432,7 @@ create_working_paper()
 		xl.Sheets("BB").Delete()
 		xl.Sheets("BC").Delete()
 		xl.Sheets("BD").Delete()
-		xl.Sheets("ÀûÃş").Delete()
+		xl.Sheets("ì ì¸µ").Delete()
 		xl.Sheets("DS").Select
 	}
 
@@ -1555,7 +1555,7 @@ create_working_paper()
 		temp_str := trim(A_LoopField)
 		StringUpper, temp_str, temp_str
 
-		if (instr(temp_str, "³³±â") <> 0)
+		if (instr(temp_str, "ë‚©ê¸°") <> 0)
 		{
 			StringTrimLeft, delivery, temp_str, 6
 		}
@@ -1586,7 +1586,7 @@ create_working_paper()
 						psr_color := "GREEN"
 						continue
 					}
-					IfInString, temp_str, ³ì»ö
+					IfInString, temp_str, ë…¹ìƒ‰
 					{
 						psr_color := "GREEN"
 						continue
@@ -1596,12 +1596,12 @@ create_working_paper()
 						psr_color := "WHITE"
 						continue
 					}
-					IfInString, temp_str, ¹é»ö
+					IfInString, temp_str, ë°±ìƒ‰
 					{
 						psr_color := "WHITE"
 						continue
 					}
-					IfInString, temp_str, Èò»ö
+					IfInString, temp_str, í°ìƒ‰
 					{
 						psr_color := "WHITE"
 						continue
@@ -1611,7 +1611,7 @@ create_working_paper()
 						psr_color := "BLUE"
 						continue
 					}
-					IfInString, temp_str, Ã»»ö
+					IfInString, temp_str, ì²­ìƒ‰
 					{
 						psr_color := "BLUE"
 						continue
@@ -1621,7 +1621,7 @@ create_working_paper()
 						psr_color := "RED"
 						continue
 					}
-					IfInString, temp_str, Àû»ö
+					IfInString, temp_str, ì ìƒ‰
 					{
 						psr_color := "RED"
 						continue
@@ -1630,42 +1630,42 @@ create_working_paper()
 					IfInString, temp_str, BLACK
 					{
 						psr_color := "BLACK"
-						IfInString, temp_str, ¹«±¤
+						IfInString, temp_str, ë¬´ê´‘
 						{
-							psr_color := psr_color . " ¹«±¤"
+							psr_color := psr_color . " ë¬´ê´‘"
 							continue
 						}
-						IfInString, temp_str, À¯±¤
+						IfInString, temp_str, ìœ ê´‘
 						{
-							psr_color := psr_color . " À¯±¤"
-							continue
-						}
-					}
-					IfInString, temp_str, ºí·¢
-					{
-						psr_color := "BLACK"
-						IfInString, temp_str, ¹«±¤
-						{
-							psr_color := psr_color . " ¹«±¤"
-							continue
-						}
-						IfInString, temp_str, À¯±¤
-						{
-							psr_color := psr_color . " À¯±¤"
+							psr_color := psr_color . " ìœ ê´‘"
 							continue
 						}
 					}
-					IfInString, temp_str, °ËÁ¤
+					IfInString, temp_str, ë¸”ë™
 					{
 						psr_color := "BLACK"
-						IfInString, temp_str, ¹«±¤
+						IfInString, temp_str, ë¬´ê´‘
 						{
-							psr_color := psr_color . " ¹«±¤"
+							psr_color := psr_color . " ë¬´ê´‘"
 							continue
 						}
-						IfInString, temp_str, À¯±¤
+						IfInString, temp_str, ìœ ê´‘
 						{
-							psr_color := psr_color . " À¯±¤"
+							psr_color := psr_color . " ìœ ê´‘"
+							continue
+						}
+					}
+					IfInString, temp_str, ê²€ì •
+					{
+						psr_color := "BLACK"
+						IfInString, temp_str, ë¬´ê´‘
+						{
+							psr_color := psr_color . " ë¬´ê´‘"
+							continue
+						}
+						IfInString, temp_str, ìœ ê´‘
+						{
+							psr_color := psr_color . " ìœ ê´‘"
 							continue
 						}
 					}
@@ -1678,12 +1678,12 @@ create_working_paper()
 						silk_color := "WHITE"
 						continue
 					}
-					IfInString, temp_str, ¹é»ö
+					IfInString, temp_str, ë°±ìƒ‰
 					{
 						silk_color := "WHITE"
 						continue
 					}
-					IfInString, temp_str, Èò»ö
+					IfInString, temp_str, í°ìƒ‰
 					{
 						silk_color := "WHITE"
 						continue
@@ -1692,42 +1692,42 @@ create_working_paper()
 					IfInString, temp_str, BLACK
 					{
 						silk_color := "BLACK"
-						IfInString, temp_str, ¹«±¤
+						IfInString, temp_str, ë¬´ê´‘
 						{
-							silk_color := silk_color . " ¹«±¤"
+							silk_color := silk_color . " ë¬´ê´‘"
 							continue
 						}
-						IfInString, temp_str, À¯±¤
+						IfInString, temp_str, ìœ ê´‘
 						{
-							silk_color := silk_color . " À¯±¤"
-							continue
-						}
-					}
-					IfInString, temp_str, ºí·¢
-					{
-						silk_color := "BLACK"
-						IfInString, temp_str, ¹«±¤
-						{
-							silk_color := silk_color . " ¹«±¤"
-							continue
-						}
-						IfInString, temp_str, À¯±¤
-						{
-							silk_color := silk_color . " À¯±¤"
+							silk_color := silk_color . " ìœ ê´‘"
 							continue
 						}
 					}
-					IfInString, temp_str, °ËÁ¤
+					IfInString, temp_str, ë¸”ë™
 					{
 						silk_color := "BLACK"
-						IfInString, temp_str, ¹«±¤
+						IfInString, temp_str, ë¬´ê´‘
 						{
-							silk_color := silk_color . " ¹«±¤"
+							silk_color := silk_color . " ë¬´ê´‘"
 							continue
 						}
-						IfInString, temp_str, À¯±¤
+						IfInString, temp_str, ìœ ê´‘
 						{
-							silk_color := silk_color . " À¯±¤"
+							silk_color := silk_color . " ìœ ê´‘"
+							continue
+						}
+					}
+					IfInString, temp_str, ê²€ì •
+					{
+						silk_color := "BLACK"
+						IfInString, temp_str, ë¬´ê´‘
+						{
+							silk_color := silk_color . " ë¬´ê´‘"
+							continue
+						}
+						IfInString, temp_str, ìœ ê´‘
+						{
+							silk_color := silk_color . " ìœ ê´‘"
 							continue
 						}
 					}
@@ -1738,7 +1738,7 @@ create_working_paper()
 
 	If ((psr_color = "BLACK") and (InStr(model_name, "BT", StartingPos := 1) <> 0) and (psr_color = "BLACK"))
 	{
-		psr_color := "BLACK ¹«±¤"
+		psr_color := "BLACK ë¬´ê´‘"
 	}
 
 	if (delivery <> "")
@@ -1807,14 +1807,14 @@ create_working_paper()
 	{
 		xl.Range("E" . psr_cell).Value := psr_color
 		xl.ActiveSheet.range("E" . psr_cell).Interior.ColorIndex := 0
-		xl.Range("K" . psr_remark_cell).Value := psr_color . " ÁÖÀÇ!"
+		xl.Range("K" . psr_remark_cell).Value := psr_color . " ì£¼ì˜!"
 		xl.ActiveSheet.range("K" . psr_remark_cell).Interior.ColorIndex := 0
 	}
 	if (silk_color <> "")
 	{
 		xl.Range("E" . silk_cell).Value := silk_color
 		xl.ActiveSheet.range("E" . silk_cell).Interior.ColorIndex := 0
-		xl.Range("K" . silk_remark_cell).Value := silk_color . " ÁÖÀÇ!"
+		xl.Range("K" . silk_remark_cell).Value := silk_color . " ì£¼ì˜!"
 		xl.ActiveSheet.range("K" . silk_remark_cell).Interior.ColorIndex := 0
 	}
 }
